@@ -1,0 +1,37 @@
+{
+  "name": "pic-to-lp",
+  "version": "0.1.0",
+  "description": "Photograph a textbook page, get a print-ready 2-page lesson plan PDF back. Pipeline: OCR → metadata extract → Kie.ai render → PDF assembly.",
+  "main": "src/prompt-builder.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "render:english": "node examples/render_english.js examples/sample_input.jpg",
+    "render:urdu": "node examples/render_english.js examples/sample_input.jpg ur"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/s3-request-presigner": "^3.600.0",
+    "axios": "^1.7.0",
+    "openai": "^4.60.0",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.33.0"
+  },
+  "keywords": [
+    "lesson-plan",
+    "edtech",
+    "pakistan",
+    "whatsapp",
+    "kie.ai",
+    "gpt-image-2",
+    "nano-banana-pro",
+    "ocr",
+    "urdu",
+    "sindhi",
+    "punjabi",
+    "swahili",
+    "arabic"
+  ]
+}
